@@ -1,0 +1,15 @@
+# Ignore data files
+metadata.csv
+cleaned_metadata.csv.gz
+
+# Ignore generated outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor settings
+.vscode/
